@@ -19,7 +19,7 @@ export const authOptions:AuthOptions={
       password: { label: "Password", type: "password" }
     },
     authorize:async function(credentials){
-        const response=await fetch(`${process.env.NEXTAUTH_API_BASE_URL}/api/v1/auth/signin`,{
+        const response=await fetch(`${process.env.API}/api/v1/auth/signin`,{
             method:'post',
             body:JSON.stringify({
                 email: credentials?.email,
